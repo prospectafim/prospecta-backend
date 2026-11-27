@@ -170,6 +170,15 @@ CARTEIRAS = [
         "CPER":0.025,"CANE":0.020,
         "REMX":0.020,"Bitcoin":0.010,
     }),
+    (date(2026, 11, 27), {
+        # Entrada em Ibovespa via BOVA11 (7%) @ IBOV 166.698,56
+        # Encerramento de Bitcoin (1% → 0%) + LFT 2031 (39% → 33%)
+        "LFT 2031":0.330,"NTN-B 2029":0.195,"NTN-B 2035":0.145,
+        "BOVA11":0.070,
+        "STIP":0.030,"IAU":0.030,"IVV":0.075,"AVGO":0.030,"TTWO":0.030,
+        "CPER":0.025,"CANE":0.020,
+        "REMX":0.020,
+    }),
 ]
 
 # Futuros/derivativos
